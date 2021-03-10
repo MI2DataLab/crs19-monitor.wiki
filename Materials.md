@@ -2,6 +2,7 @@
 
 ## Apps
 
+* [Global Nexstrain](https://nextstrain.org/ncov/global)
 * [Śledzenie ewolucji wirusa SARS-CoV-2 w Polsce](https://sarswpolsce.pl)
 * [German SARS-Cov-2 sequences](https://civnb.info/germany/?c=division&p=full&r=city)
 
