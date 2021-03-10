@@ -1,1 +1,5 @@
 # Documentation
+
+<p align="center">
+<img width=800 src="https://github.com/MI2DataLab/crs19-monitor/blob/main/doc/schema.svg">
+</p>
