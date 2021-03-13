@@ -1,5 +1,3 @@
-# Materials
-
 ## Apps
 
 * [Global Nexstrain](https://nextstrain.org/ncov/global)
