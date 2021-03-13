@@ -1,6 +1,10 @@
 # Documentation
 
-TBD
+## Python requirements
+ 
+```
+pip install -r requirements.txt
+```
 
 ## Schema
 
