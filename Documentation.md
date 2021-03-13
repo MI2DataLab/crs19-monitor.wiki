@@ -1,6 +1,8 @@
 ## Python requirements
  
 ```
+conda env update --file enviroment.yml
+conda activate crs19
 pip install -r requirements.txt
 ```
 
@@ -12,13 +14,6 @@ Add login and password to `secret.py`
 elogin="username"
 epass="password"
 ```
-
-## Pango conda environment
-
-```
-conda env update --file enviroment.yml
-```
-
 
 ## Schema
 
