@@ -45,7 +45,7 @@ clade   color   is_alarm        name
 20A/S.478K              1
 ```
 
-**pango_config.yml**
+**data/pango_config.yml**
 ```
 color:
 name:
